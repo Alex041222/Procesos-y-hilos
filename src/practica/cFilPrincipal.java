@@ -8,7 +8,7 @@ public class cFilPrincipal {
     System . out . println ("Fil secundari iniciat.");
 
     cFil vObjecteFil = new cFil ("#1");
-
+    vObjecteFil.sTemporitzacio(50); 
     //alternativa: innecessari
     Thread vFil = new Thread (vObjecteFil);
 
