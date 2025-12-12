@@ -18,8 +18,9 @@ public class cFilPrincipal {
     System . out . println ("Iniciant execució procés principal");
 
     try {
-
+    vFil.join(); 
       for (int vComptador = 0; vComptador < 10; vComptador ++) {
+      
 
         Thread . sleep (500);
 
@@ -36,7 +37,6 @@ public class cFilPrincipal {
     }
 
     System . out . println ("Acabant execució procès principal");
-
   }
 
 }
